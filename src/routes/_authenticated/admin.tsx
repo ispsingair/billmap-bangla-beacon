@@ -1,3 +1,4 @@
+import { LiveDate } from "@/components/LiveDate";
 import { ClientOnly, createFileRoute, Link } from "@tanstack/react-router";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { lazy, Suspense, useState } from "react";
@@ -121,6 +122,7 @@ function AdminPage() {
       <header className="flex items-center gap-2 border-b bg-card px-3 py-2">
         <Button variant="ghost" size="icon" asChild><Link to="/"><ArrowLeft /></Link></Button>
         <h1 className="font-bold">Admin</h1>
+        <LiveDate className="ml-auto" />
       </header>
       <div className="mx-auto max-w-3xl p-3">
         <Tabs defaultValue="customers">
