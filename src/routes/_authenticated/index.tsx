@@ -1,3 +1,4 @@
+import { LiveDate } from "@/components/LiveDate";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
 import { lazy, Suspense, useMemo, useState } from "react";
@@ -118,6 +119,7 @@ function MapPage() {
             </div>
           )}
         </div>
+        <LiveDate className="hidden md:block" />
         {data.role === "admin" && <Button variant="ghost" size="icon" asChild title="Admin">
           <Link to="/admin"><Settings /></Link>
         </Button>}
